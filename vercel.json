@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/excuse.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/excuse", "dest": "/api/excuse.js" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
